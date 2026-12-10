@@ -3,6 +3,9 @@ package desertexit
 import (
 	"context"
 	"encoding/json"
+	"math/big"
+	"testing"
+
 	zkbnb "github.com/bnb-chain/zkbnb-eth-rpc/core"
 	"github.com/bnb-chain/zkbnb-eth-rpc/rpc"
 	"github.com/bnb-chain/zkbnb/common/abicoder"
@@ -10,11 +13,9 @@ import (
 	"github.com/ethereum/go-ethereum/accounts/abi/bind"
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/zeromicro/go-zero/core/logx"
-	"math/big"
-	"testing"
 )
 
-//const networkRpc = "https://bsc-testnet.nodereal.io/v1/a1cee760ac744f449416a711f20d99dd"
+// const networkRpc = "https://bsc-mainnet-light-meganode.bk.nodereal.cc"
 const networkRpc = "https://data-seed-prebsc-1-s3.binance.org:8545"
 
 const commitHash = "0x3605c0166faa94f1ea330f2e61d9da8a449e6dfe70fce58ca9cc814fd98ae7cc"
